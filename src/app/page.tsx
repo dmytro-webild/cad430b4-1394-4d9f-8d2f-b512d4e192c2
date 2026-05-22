@@ -67,7 +67,7 @@ export default function LandingPage() {
           href: "#about",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/high-angle-arrangement-with-vr-glasses_23-2148847752.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/high-angle-arrangement-with-vr-glasses_23-2148847752.jpg?_wi=1"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/portrait-smiling-girl-shows-okay-ok-signs-look-satisfied-recommend-good-company-perfect-quality-praise-good-job-well-done-standing-pleased-against-white-background_176420-54380.jpg",
@@ -115,17 +115,17 @@ export default function LandingPage() {
         {
           title: "Fast Shipping",
           description: "Global delivery logistics for your convenience.",
-          imageSrc: "http://img.b2bpic.net/free-photo/logistics-means-transport-together-with-technological-futuristic-holograms_23-2151662932.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/logistics-means-transport-together-with-technological-futuristic-holograms_23-2151662932.jpg?_wi=1",
         },
         {
           title: "Secure Payments",
           description: "Industry-standard encryption for financial safety.",
-          imageSrc: "http://img.b2bpic.net/free-photo/shattered-glass-fragments-with-glowing-orange-light_84443-94604.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/shattered-glass-fragments-with-glowing-orange-light_84443-94604.jpg?_wi=1",
         },
         {
           title: "Global Reach",
           description: "Serving customers across diverse geographical regions.",
-          imageSrc: "http://img.b2bpic.net/free-photo/pointer-pin-location-earth-global-world-with-cardboard-boxes-transportation-logistics-concept-pink-background-icon-symbol-3d-rendering_56104-1283.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/pointer-pin-location-earth-global-world-with-cardboard-boxes-transportation-logistics-concept-pink-background-icon-symbol-3d-rendering_56104-1283.jpg?_wi=1",
         },
       ]}
       title="Why Choose Us?"
@@ -144,7 +144,7 @@ export default function LandingPage() {
           id: "p1",
           name: "Wireless Headphones",
           price: "$199",
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-silver-black-ear-headphones_9975-133599.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-silver-black-ear-headphones_9975-133599.jpg?_wi=1",
         },
         {
           id: "p2",
@@ -237,7 +237,7 @@ export default function LandingPage() {
           quote: "Seamless experience and high quality products.",
           tag: "Verified",
           avatarSrc: "http://img.b2bpic.net/free-photo/businesswoman-with-laptop-street_23-2147787704.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-arrangement-with-vr-glasses_23-2148847752.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-arrangement-with-vr-glasses_23-2148847752.jpg?_wi=2",
           imageAlt: "professional portrait blue background",
         },
         {
@@ -248,7 +248,7 @@ export default function LandingPage() {
           quote: "Quick checkout and reliable delivery.",
           tag: "Verified",
           avatarSrc: "http://img.b2bpic.net/free-photo/man-with-headphones-smiling_1149-581.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/logistics-means-transport-together-with-technological-futuristic-holograms_23-2151662932.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/logistics-means-transport-together-with-technological-futuristic-holograms_23-2151662932.jpg?_wi=2",
           imageAlt: "professional portrait blue background",
         },
         {
@@ -259,7 +259,7 @@ export default function LandingPage() {
           quote: "Love the exclusive content and updates.",
           tag: "Verified",
           avatarSrc: "http://img.b2bpic.net/free-photo/teenager-light-movie-projector_23-2149489808.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/shattered-glass-fragments-with-glowing-orange-light_84443-94604.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/shattered-glass-fragments-with-glowing-orange-light_84443-94604.jpg?_wi=2",
           imageAlt: "professional portrait blue background",
         },
         {
@@ -270,7 +270,7 @@ export default function LandingPage() {
           quote: "Great selection, even better prices.",
           tag: "Verified",
           avatarSrc: "http://img.b2bpic.net/free-photo/pretty-attractive-young-mixed-race-model-with-large-afro-wearing-navy-jacket-her-naked-body-shorts_633478-1216.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/pointer-pin-location-earth-global-world-with-cardboard-boxes-transportation-logistics-concept-pink-background-icon-symbol-3d-rendering_56104-1283.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/pointer-pin-location-earth-global-world-with-cardboard-boxes-transportation-logistics-concept-pink-background-icon-symbol-3d-rendering_56104-1283.jpg?_wi=2",
           imageAlt: "professional portrait blue background",
         },
         {
@@ -281,7 +281,7 @@ export default function LandingPage() {
           quote: "Excellent customer support and fast resolution.",
           tag: "Verified",
           avatarSrc: "http://img.b2bpic.net/free-photo/young-woman-builder-worker-construction-uniform-safety-helmet-standing-with-arms-crossed-looking-up-orange-wall_141793-29123.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-silver-black-ear-headphones_9975-133599.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-silver-black-ear-headphones_9975-133599.jpg?_wi=2",
           imageAlt: "professional portrait blue background",
         },
       ]}
